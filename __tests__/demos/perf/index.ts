@@ -1,0 +1,10 @@
+export { circles } from './circles';
+export { rects } from './rect';
+export { imagePerf } from './image';
+export { attrUpdate } from './attr-update';
+export { massiveAttrs } from './massive-attrs';
+export { canvasApi } from './canvas-api';
+export { javascript } from './javascript';
+export { event } from './event';
+export { destroyEvent } from './destroy-event';
+export { customEvent } from './custom-event';
